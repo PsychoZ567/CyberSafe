@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CyberSafe — Phishing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">CYBER<span>SAFE</span></a>
+    <button class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="phishing.html" class="active">Phishing</a></li>
+      <li><a href="password.html">Password</a></li>
+      <li><a href="safety.html">Stay Safe</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>SPOT THE <span>PHISH</span></h1>
+    <p>Can you identify what's suspicious in this email? Click on the parts you think are red flags.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <div class="section">
+    <p class="section-title">Suspicious Email</p>
+    <p class="section-subtitle">Click on the highlighted parts to reveal why they are dangerous.</p>
+
+    <div class="email-box">
+      <div class="email-header">
+        <p><strong>From:</strong> <span class="phish-item" data-answer="The email address is fake. It says 'security' but the domain is suspicious and not official.">security-team@g00gle-alerts.com</span></p>
+        <p><strong>To:</strong> you@email.com</p>
+        <p><strong>Subject:</strong> <span class="phish-item" data-answer="Urgent language is a classic phishing trick. They want you to panic and act fast without thinking.">⚠️ URGENT: Your account has been compromised!</span></p>
+      </div>
+
+      <hr class="divider" />
+
+      <div class="email-body">
+        <p>Dear Valued Customer,</p>
+        <br />
+        <p>We have detected <span class="phish-item" data-answer="Vague scary language. They don't tell you WHAT activity because it's fake.">unusual activity</span> on your account. Your account will be <span class="phish-item" data-answer="Threatening to suspend your account creates fear and urgency — a manipulation tactic.">permanently suspended</span> within <span class="phish-item" data-answer="Fake deadlines pressure you to act immediately without thinking critically.">24 hours</span> unless you verify your identity immediately.</p>
+        <br />
+        <p>Please click the link below to verify your account:</p>
+        <br />
+        <p><span class="phish-item link-phish" data-answer="This link looks real but the URL is fake. Always hover over links before clicking. This goes to a scam site.">🔗 https://www.g00gle-security-verify.com/login</span></p>
+        <br />
+        <p>If you do not act now, your data will be permanently lost.</p>
+        <br />
+        <p>Regards,</p>
+        <p><span class="phish-item" data-answer="The signature looks official but anyone can write this. Real companies use verified emails, not random domains.">Google Security Team</span></p>
+        <p><span class="phish-item" data-answer="This phone number is fake. Scammers add fake contact info to appear legitimate.">Support: +852 1234 5678</span></p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  <div class="section">
+    <p class="section-title">Red Flags to Remember</p>
+    <p class="section-subtitle">These are the most common signs of a phishing email.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">📧</div>
+        <h3>Fake Email Address</h3>
+        <p>Look closely at the sender's email. Scammers use addresses that look similar to real ones but have small differences.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⏰</div>
+        <h3>Urgency & Pressure</h3>
+        <p>Phrases like "ACT NOW" or "24 hours" are designed to make you panic and skip thinking.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔗</div>
+        <h3>Suspicious Links</h3>
+        <p>Always hover over links before clicking. If the URL looks weird or unfamiliar, don't click it.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">😨</div>
+        <h3>Fear Tactics</h3>
+        <p>Threatening to delete your account or data is a classic manipulation technique used by hackers.</p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  <div class="section" style="text-align: center;">
+    <p class="section-title">How Strong Is Your Password?</p>
+    <p class="section-subtitle">Next up — check if your password can survive a hack.</p>
+    <a href="password.html" class="hero-btn">CHECK PASSWORD</a>
+  </div>
+
+  <footer>
+    <p>Built by <span>Magge Kot</span> — G10 &nbsp;|&nbsp; <span>CYBERSAFE</span></p>
+  </footer>
+
+  <div id="popup-overlay">
+    <div id="popup-box">
+      <p id="popup-text"></p>
+      <button class="btn" onclick="closePopup()">GOT IT</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
